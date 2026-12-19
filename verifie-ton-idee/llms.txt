@@ -1,0 +1,13 @@
+# verifie-ton-idee
+
+> Skill d'agent (format Agent Skills : SKILL.md) qui teste une idée de business avant de construire : faille mortelle, concurrents, suppositions risquées, note sur 25, verdict. En français. Licence MIT. Aucune clé ni outil payant ; la recherche web aide.
+
+Installer : copie ce dossier entier dans le dossier de skills de ton agent (Claude Code : `~/.claude/skills/verifie-ton-idee/` ; Codex : `.agents/skills/verifie-ton-idee/`). Ensuite, demande simplement : « vérifie mon idée : ... ».
+
+## Fichiers
+- [SKILL.md](SKILL.md) : les instructions pour l'agent (à charger quand l'utilisateur présente une idée)
+- [references/exemple.md](references/exemple.md) : un rapport complet, à lire seulement si tu as besoin d'un modèle
+
+## Optionnel
+- [README.md](README.md) : la page pour les humains (démo, avant/après, crédits)
+- [LICENSE](LICENSE) : MIT

@@ -1,0 +1,9 @@
+# Skills en VF
+
+> Skills d'agent gratuits en français, au format Agent Skills (un dossier par skill avec un SKILL.md). Licence MIT. Pour installer un skill : copie son dossier dans le dossier de skills de ton agent.
+
+## Skills
+- [verifie-ton-idee](verifie-ton-idee/SKILL.md) : teste une idée de business avant de construire (faille mortelle, concurrents, test à 0 €, note sur 25, verdict)
+
+## Optionnel
+- [README.md](README.md) : la page pour les humains
