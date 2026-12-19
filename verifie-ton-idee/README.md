@@ -4,7 +4,7 @@
 
 Avant de coder ton idée pendant 3 semaines, ton agent cherche ce qui peut la tuer. En 2 minutes.
 
-![démo](media/demo.mp4)
+[![démo : regarde la vidéo de 13 s](media/cover.png)](media/demo.mp4)
 
 **Sans le skill :** « Super idée ! Voici 10 fonctionnalités pour commencer... »
 **Avec le skill :**
