@@ -3,7 +3,7 @@ name: verifie-ton-idee
 description: "Teste une idée de business ou de produit avant de construire quoi que ce soit. Cherche la faille qui peut la tuer, trouve les vrais concurrents, liste les suppositions les plus risquées avec le test le moins cher pour chacune, note l'idée sur 25 et donne un verdict (Fonce, Teste petit, Pivote ou Laisse tomber). Utilise quand quelqu'un dit « j'ai une idée », « ça vaut le coup ? », « les gens paieraient ? » ou « on le construit ? ». Pas pour planifier la construction, écrire du code ou lancer une campagne : ici on réfléchit, on ne construit pas."
 license: MIT
 metadata:
-  author: ouf27
+  author: virgcreat
   version: "1.1"
   source: "Adapté de project-idea-validator et assumption-mapping (VoltAgent/awesome-claude-code-subagents, MIT)"
 ---
